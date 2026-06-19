@@ -8,6 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+.pylintrc
 
 #logs
 game_state.jsonl
+game_events.jsonl
